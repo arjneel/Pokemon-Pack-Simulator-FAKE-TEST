@@ -16,7 +16,7 @@ DB_PATH = os.path.join(HERE, "instance", "game.db")
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # This safely builds the path to schema.sql in your root folder
-SCHEMA_PATH = os.path.join(BASE_DIR, 'schema.sql')
+SCHEMA_PATH = '/app/schema.sql'
 
 STARTING_MONEY = 50.00
 
