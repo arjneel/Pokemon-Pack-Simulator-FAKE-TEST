@@ -13,7 +13,10 @@ from flask import g
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(HERE, "instance", "game.db")
-SCHEMA_PATH = os.path.join(HERE, "schema.sql")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# This safely builds the path to schema.sql in your root folder
+SCHEMA_PATH = os.path.join(BASE_DIR, 'schema.sql')
 
 STARTING_MONEY = 50.00
 
