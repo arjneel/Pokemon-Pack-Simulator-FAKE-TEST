@@ -338,5 +338,8 @@ def reset():
 
 
 if __name__ == "__main__":
-    db.init_db()
-    app.run(debug=True)
+    import os
+    # Get port from Railway environment variables, defaulting to 5000 locally
+    port = int(os.environ.get("PORT", 5000))
+    # Must bind to 0.0.0.0 to accept public external traffic
+    app.run(host='0.0.0.0', port=port)
