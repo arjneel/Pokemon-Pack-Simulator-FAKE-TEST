@@ -1,0 +1,21 @@
+# The SQLite save file. Each person who runs the app gets their own.
+instance/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# The card images are already unzipped into static/images/, which is where
+# the app actually reads them from. These two are the original download and
+# would just be a duplicate ~4 MB in the repo.
+*.zip
+Pitch Black Card Set/
