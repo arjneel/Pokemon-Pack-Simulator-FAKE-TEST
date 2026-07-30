@@ -11,7 +11,7 @@ import os
 import random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CSV_PATH = os.path.join(HERE, "data", "pokemon_dataset.csv")
+CSV_PATH = 'pokemon_dataset.csv'
 
 # How much a booster pack costs the player.
 PACK_PRICE = 5.00
